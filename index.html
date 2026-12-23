@@ -323,7 +323,8 @@
   .s-go svg { width: 16px; height: 16px; }
   .social:hover .s-icon { background: var(--neon); color: #000; }
   .social:hover .s-go { color: var(--neon); transform: translate(2px, -2px); }
-  @media (max-width: 900px) { .socials { grid-template-columns: repeat(2, 1fr); } }
+  .social.wide { grid-column: span 2; }
+  @media (max-width: 900px) { .socials { grid-template-columns: repeat(2, 1fr); } .social.wide { grid-column: auto; } }
   @media (max-width: 420px) { .socials { grid-template-columns: 1fr; } }
 
   /* Back to top */
@@ -587,14 +588,14 @@
           <span class="s-text"><b>Spotify</b><span>Osman Er</span></span>
           <span class="s-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
         </a>
-        <a class="card social" href="https://www.youtube.com/@osmanertr" target="_blank" rel="noopener" aria-label="YouTube, Mühendislik: @osmanertr" data-reveal>
+        <a class="card social wide" href="https://www.youtube.com/@osmanertr" target="_blank" rel="noopener" aria-label="YouTube, Mühendislik: @osmanertr" data-reveal>
           <span class="s-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3V9Z"/></svg></span>
           <span class="s-text"><b>Mühendislik</b><span>@osmanertr</span></span>
           <span class="s-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
         </a>
-        <a class="card social" href="https://www.youtube.com/@osmertr" target="_blank" rel="noopener" aria-label="YouTube, Gündem, Tarih: @osmertr" data-reveal>
+        <a class="card social wide" href="https://www.youtube.com/@osmertr" target="_blank" rel="noopener" aria-label="YouTube, Gündem ve Tarih: @osmertr" data-reveal>
           <span class="s-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3V9Z"/></svg></span>
-          <span class="s-text"><b>Gündem, Tarih</b><span>@osmertr</span></span>
+          <span class="s-text"><b>Gündem ve Tarih</b><span>@osmertr</span></span>
           <span class="s-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
         </a>
     </div>
