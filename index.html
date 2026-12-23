@@ -77,7 +77,8 @@
     "https://www.facebook.com/share/1BX7HU9219/",
     "https://www.snapchat.com/add/theosmaner",
     "https://open.spotify.com/user/ub2qj1yfqhi1647e68i5mjotm",
-    "https://www.youtube.com/@theosmanertr",
+    "https://www.youtube.com/@osmanertr",
+    "https://www.youtube.com/@osmertr",
     "https://linktr.ee/osmaner"
   ]
 }
@@ -169,6 +170,9 @@
   }
   .mail-btn svg { width: 18px; height: 18px; }
   .mail-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 30px -10px rgba(228, 255, 26, .6); }
+  .channels { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; width: 100%; max-width: 620px; }
+  .channels .s-icon { background: var(--neon); color: #000; }
+  @media (max-width: 560px) { .channels { grid-template-columns: 1fr; } }
   .icons { display: flex; flex-wrap: wrap; gap: 8px; }
   .icon-btn {
     height: 44px; padding: 0 16px 0 13px; border-radius: 999px;
@@ -322,7 +326,8 @@
   .s-go svg { width: 16px; height: 16px; }
   .social:hover .s-icon { background: var(--neon); color: #000; }
   .social:hover .s-go { color: var(--neon); transform: translate(2px, -2px); }
-  @media (max-width: 900px) { .socials { grid-template-columns: repeat(2, 1fr); } }
+  .social.wide { grid-column: span 2; }
+  @media (max-width: 900px) { .socials { grid-template-columns: repeat(2, 1fr); } .social.wide { grid-column: auto; } }
   @media (max-width: 420px) { .socials { grid-template-columns: 1fr; } }
 
   /* Back to top */
@@ -369,6 +374,18 @@
 
     <div class="hero-actions" style="--d:.6s">
       <a class="mail-btn" href="mailto:osmaner.resmi@gmail.com" title="E-posta gönder"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>osmaner.resmi@gmail.com</a>
+      <div class="channels">
+        <a class="card social" href="https://www.youtube.com/@osmanertr" target="_blank" rel="noopener" aria-label="YouTube, Mühendislik: @osmanertr">
+          <span class="s-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3V9Z"/></svg></span>
+          <span class="s-text"><b>Mühendislik</b><span>@osmanertr</span></span>
+          <span class="s-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+        </a>
+        <a class="card social" href="https://www.youtube.com/@osmertr" target="_blank" rel="noopener" aria-label="YouTube, Gündem ve Tarih: @osmertr">
+          <span class="s-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3V9Z"/></svg></span>
+          <span class="s-text"><b>Gündem ve Tarih</b><span>@osmertr</span></span>
+          <span class="s-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+        </a>
+      </div>
       <div class="icons">
             <a class="icon-btn" href="https://www.linkedin.com/in/theosmaner" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg><span>LinkedIn</span></a>
             <a class="icon-btn" href="https://www.instagram.com/theosmaner" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1" fill="currentColor" stroke="none"/></svg><span>Instagram</span></a>
@@ -378,7 +395,6 @@
             <a class="icon-btn" href="https://www.facebook.com/share/1BX7HU9219/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.4-3.3h-3.2V8.4c0-.9.3-1.6 1.6-1.6h1.7V3.9c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.3v3.3h2.8V22h3.4Z"/></svg><span>Facebook</span></a>
             <a class="icon-btn" href="https://www.snapchat.com/add/theosmaner" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.8c2.9 0 4.8 2.1 4.8 5v2.5l1.5-.5c.6-.2 1 .6.5 1l-2 1.1c.6 1.7 1.8 2.9 3.5 3.5.5.2.4.8-.1 1l-1.5.4-.4 1.3-1.9-.2c-1 0-1.8 1.3-4.4 1.3s-3.4-1.3-4.4-1.3l-1.9.2-.4-1.3-1.5-.4c-.5-.2-.6-.8-.1-1 1.7-.6 2.9-1.8 3.5-3.5l-2-1.1c-.5-.4-.1-1.2.5-1l1.5.5V7.8c0-2.9 1.9-5 4.8-5Z"/></svg><span>Snapchat</span></a>
             <a class="icon-btn" href="https://open.spotify.com/user/ub2qj1yfqhi1647e68i5mjotm" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7 9.5c3.5-1 7.3-.7 10.3 1"/><path d="M7.6 12.6c2.9-.8 5.9-.5 8.4.9"/><path d="M8.2 15.5c2.2-.6 4.4-.4 6.4.7"/></svg><span>Spotify</span></a>
-            <a class="icon-btn" href="https://www.youtube.com/@theosmanertr" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3V9Z"/></svg><span>YouTube</span></a>
       </div>
     </div>
 
@@ -583,6 +599,16 @@
         <a class="card social" href="https://open.spotify.com/user/ub2qj1yfqhi1647e68i5mjotm" target="_blank" rel="noopener" data-reveal>
           <span class="s-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7 9.5c3.5-1 7.3-.7 10.3 1"/><path d="M7.6 12.6c2.9-.8 5.9-.5 8.4.9"/><path d="M8.2 15.5c2.2-.6 4.4-.4 6.4.7"/></svg></span>
           <span class="s-text"><b>Spotify</b><span>Osman Er</span></span>
+          <span class="s-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+        </a>
+        <a class="card social wide" href="https://www.youtube.com/@osmanertr" target="_blank" rel="noopener" aria-label="YouTube, Mühendislik: @osmanertr" data-reveal>
+          <span class="s-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3V9Z"/></svg></span>
+          <span class="s-text"><b>Mühendislik</b><span>@osmanertr</span></span>
+          <span class="s-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+        </a>
+        <a class="card social wide" href="https://www.youtube.com/@osmertr" target="_blank" rel="noopener" aria-label="YouTube, Gündem ve Tarih: @osmertr" data-reveal>
+          <span class="s-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3V9Z"/></svg></span>
+          <span class="s-text"><b>Gündem ve Tarih</b><span>@osmertr</span></span>
           <span class="s-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
         </a>
     </div>
